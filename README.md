@@ -1,4 +1,4 @@
-# CST-120 Milestone 7 – Final Portfolio Website
+# Final Portfolio Website
 
 **Name:** Saniya Sharma
 
@@ -83,11 +83,6 @@ Since the forms use external services, visitors should avoid entering sensitive 
 
 **Creating Value:** I focused on creating a website that is easy to navigate and provides a pleasant experience for visitors.
 
-## Christian Worldview
-
-This project reflects service and stewardship by considering accessibility, user privacy, and respectful communication. I learned that web development is not only about creating a website that looks good but also about creating something helpful and responsible.
-
-## Known Issues and Future Improvements
 
 There are still areas that I would like to improve. I would like to improve form submission functionality, optimize media files, review accessibility, and continue improving the overall design.
 
