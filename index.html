@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<!--
+    CST-120 Milestone 7
+    Author: Saniya Sharma
+    Purpose: Personal portfolio home page.
+    Bootstrap 5.3.3 - MIT License
+    Lora Font - SIL Open Font License
+-->
+<!--
+Curiosity: Encourages visitors to explore my portfolio.
+Connections: Introduces my personality and interests.
+Creating Value: Provides easy access to my work.
+Christian Worldview: Welcomes everyone with kindness and respect.
+-->
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>Saniya | Personal Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Responsive navigation -->
+    <nav class="navbar navbar-expand-md"
+         aria-label="Main navigation">
+
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                Saniya.
+            </a>
+
+            <button class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNav"
+                    aria-controls="mainNav"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+
+                <div class="navbar-nav ms-auto">
+
+                    <a class="nav-link active"
+                       aria-current="page"
+                       href="index.html">Home</a>
+
+                    <a class="nav-link"
+                       href="about.html">About Me</a>
+
+                    <a class="nav-link"
+                       href="interest.html">Interests</a>
+
+                    <a class="nav-link"
+                       href="projects.html">Projects</a>
+
+                    <a class="nav-link"
+                       href="gallery.html">Gallery</a>
+
+                    <a class="nav-link"
+                       href="contact.html">Contact</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <main>
+
+        <!-- Personal introduction -->
+        <section class="row align-items-center g-4">
+
+            <div class="col-md-7">
+
+                <p>LEARNING. CREATING. BECOMING.</p>
+
+                <h1>Hi, I'm Saniya.</h1>
+
+                <p>
+                    I am a software development student with
+                    a curious mind and a creative heart.
+                    I enjoy discovering new things, challenging
+                    myself, and learning through experiences.
+                </p>
+
+                <p>
+                    While technology is a part of my journey,
+                    there is also a side of me that finds comfort
+                    in poetry, music, photographs, and the little
+                    details of everyday life.
+                </p>
+
+                <p>
+                    This portfolio is more than a collection
+                    of projects. It is a reflection of who I am,
+                    what I love, and the person I am becoming.
+                </p>
+
+                <a href="projects.html" class="btn btn-primary">
+                    View My Work
+                </a>
+
+                <a href="about.html" class="btn btn-outline-secondary">
+                    More About Me
+                </a>
+
+            </div>
+
+            <div class="col-md-5 text-center">
+
+                <img src="1b63b7dc178abeacb76b4984ecff2e81.JPEG"
+                     class="home-photo"
+                     alt="Photograph of Saniya">
+
+            </div>
+
+        </section>
+
+        <!-- Bootstrap cards -->
+        <section>
+
+            <h2>Different Sides of Me</h2>
+
+            <div class="row g-3">
+
+                <div class="col-md-4">
+
+                    <div class="card h-100">
+                        <div class="card-body">
+
+                            <h3 class="card-title">
+                                The Developer
+                            </h3>
+
+                            <p>
+                                Turning ideas into projects,
+                                solving problems, and learning
+                                something new with every line of code.
+                            </p>
+
+                            <a href="projects.html">
+                                Explore My Work
+                            </a>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <div class="card h-100">
+                        <div class="card-body">
+
+                            <h3 class="card-title">
+                                The Creative
+                            </h3>
+
+                            <p>
+                                Expressing thoughts through poetry,
+                                music, and the things that inspire me.
+                            </p>
+
+                            <a href="interest.html">
+                                My Interests
+                            </a>
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <div class="card h-100">
+                        <div class="card-body">
+
+                            <h3 class="card-title">
+                                The Observer
+                            </h3>
+
+                            <p>
+                                Finding beauty in ordinary moments
+                                and keeping memories through
+                                photographs.
+                            </p>
+
+                            <a href="gallery.html">
+                                Through My Lens
+                            </a>
+
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- JavaScript interaction -->
+        <section class="text-center">
+
+            <h2>A Little Note</h2>
+
+            <p>
+                I am still learning, still growing,
+                and still figuring things out.
+                Thank you for being part of my journey.
+            </p>
+
+            <button id="welcome-btn"
+                    type="button"
+                    class="btn btn-primary">
+                Say Hello
+            </button>
+
+            <p id="welcome-result"
+               role="status"
+               aria-live="polite"></p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Designed and developed by Saniya Sharma | 2026</p>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="js/index.js"></script>
+
+</body>
+</html>

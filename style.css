@@ -1,0 +1,204 @@
+/* CST-120 Milestone 7
+   Author: Saniya Sharma
+   Purpose: Shared styling for my personal portfolio.
+   Bootstrap: MIT License
+*/
+
+/* General page styling */
+body {
+    font-family: 'Lora', Georgia, serif;
+    background-color: #faf9f6;
+    color: #354b55;
+    margin: 0;
+    line-height: 1.8;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #285468;
+}
+
+a {
+    color: #285468;
+}
+
+/* Navigation */
+.navbar {
+    background-color: white;
+    border-bottom: 1px solid #dddddd;
+}
+
+.navbar-brand {
+    font-size: 25px;
+    color: #285468;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: #354b55;
+}
+
+.nav-link.active {
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Header */
+header {
+    background-color: #dcebef;
+    text-align: center;
+    padding: 35px;
+}
+
+/* Main content */
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+/* Home page photograph */
+.home-photo {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 8px;
+}
+
+/* Bootstrap cards */
+.card {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+}
+
+.card-title {
+    font-size: 22px;
+}
+
+/* Customize Bootstrap buttons */
+.btn-primary {
+    background-color: #285468;
+    border-color: #285468;
+}
+
+.btn-primary:hover {
+    background-color: #203f4e;
+    border-color: #203f4e;
+}
+
+/* Gallery photographs */
+.gallery-image {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: zoom-in;
+}
+
+/* Responsive media */
+img, video, audio {
+    max-width: 100%;
+}
+
+/* Form styling */
+form {
+    max-width: 650px;
+    margin: auto;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, textarea {
+    margin-bottom: 15px;
+}
+
+/* Keyboard accessibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #285468;
+    outline-offset: 3px;
+}
+
+/* Footer */
+footer {
+    background-color: #dcebef;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Standard HTML form */
+
+form label {
+    display: block;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+/* Interests page media */
+
+video {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    background-color: black;
+    border-radius: 8px;
+}
+
+audio {
+    width: 100%;
+}
+.gallery-image {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: zoom-in;
+}
+
+/* Contact form styling */
+
+input[type="hidden"] {
+    display: none;
+}
+
+.invalid-feedback {
+    margin-bottom: 10px;
+}
+/* Contact form input styling */
+
+form .form-control {
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+form label {
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+form .form-control:focus {
+    border-color: #888;
+}
+
+form button {
+    margin-top: 10px;
+}

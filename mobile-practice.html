@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <title>Saniya | Mobile Experience</title>
+
+    <!-- jQuery Mobile 1.4.5 - MIT License -->
+    <link rel="stylesheet"
+          href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+
+    <!-- Compatible jQuery version -->
+    <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
+
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+</head>
+
+<body>
+
+<div data-role="page">
+
+    <div data-role="header">
+        <h1>Saniya's Website</h1>
+    </div>
+
+    <div role="main" class="ui-content">
+
+        <!-- Example 1: Collapsible content -->
+        <h2>My Interests</h2>
+
+        <div data-role="collapsibleset">
+
+            <div data-role="collapsible">
+                <h3>Poetry</h3>
+                <p>I enjoy expressing my thoughts
+                   through poetry.</p>
+            </div>
+
+            <div data-role="collapsible">
+                <h3>Singing</h3>
+                <p>Singing is one of my favorite
+                   creative hobbies.</p>
+            </div>
+
+            <div data-role="collapsible">
+                <h3>Quiet Moments</h3>
+                <p>I enjoy coffee shops and sunsets.</p>
+            </div>
+
+        </div>
+
+        <!-- Example 2: Searchable mobile list -->
+        <h2>Explore My Website</h2>
+
+        <ul data-role="listview"
+            data-filter="true"
+            data-filter-placeholder="Find a page..."
+            data-inset="true">
+
+            <li><a href="index.html"
+                   data-ajax="false">Home</a></li>
+
+            <li><a href="about.html"
+                   data-ajax="false">About Me</a></li>
+
+            <li><a href="interest.html"
+                   data-ajax="false">Interests</a></li>
+
+            <li><a href="projects.html"
+                   data-ajax="false">Projects</a></li>
+
+                   <a 
+                           href="gallery.html">Gallery</a>
+                   
+                        <a 
+                           href="contact.html">Contact</a>
+                   
+
+        </ul>
+
+    </div>
+
+    <div data-role="footer">
+        <h4>Saniya | Personal Website</h4>
+    </div>
+
+</div>
+
+</body>
+</html>
